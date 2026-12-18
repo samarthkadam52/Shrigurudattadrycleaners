@@ -1,0 +1,491 @@
+
+/* =================================
+   CONTACT HERO
+================================= */
+
+.contact-hero {
+    width: 100%;
+    padding: 45px 8% 30px;
+    min-height: 290px;
+    display: flex;
+    align-items: center;
+    background: #F5F7FA;
+}
+
+.contact-hero-content {
+    max-width: 750px;
+}
+
+.contact-label {
+    color: #526B91;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.contact-hero h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(40px, 4.5vw, 60px);
+    line-height: 1.15;
+    color: #000040;
+    margin: 14px 0;
+}
+
+.contact-hero h1 span {
+    display: block;
+    color: #526B91;
+}
+
+.contact-hero p {
+    max-width: 600px;
+    color: #596579;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   CONTACT INFORMATION
+================================= */
+
+.contact-section {
+    width: min(1200px, 88%);
+    margin: 20px auto 75px;
+}
+
+.contact-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 38px;
+}
+
+.contact-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(28px, 3vw, 40px);
+    color: #000040;
+    margin: 14px 0;
+}
+
+.contact-heading p {
+    color: #697589;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   CONTACT GRID
+================================= */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* =================================
+   CONTACT CARDS
+================================= */
+
+.contact-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px 22px;
+    min-height: 310px;
+    background: #F8FAFC;
+    border: 1px solid #E5EAF0;
+    border-radius: 17px;
+    box-shadow: 0 5px 18px rgba(0, 0, 64, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Decorative circles */
+
+.contact-card::before {
+    content: "";
+    position: absolute;
+    width: 175px;
+    height: 175px;
+    right: -65px;
+    bottom: -95px;
+    border: 1px solid rgba(82, 107, 145, 0.18);
+    border-radius: 50%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.contact-card::after {
+    content: "";
+    position: absolute;
+    width: 115px;
+    height: 115px;
+    right: -35px;
+    bottom: -60px;
+    background: rgba(82, 107, 145, 0.06);
+    border-radius: 50%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+/* Icon */
+
+.contact-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E7EDF5;
+    color: #000040;
+    border: 1px solid #D8E2EF;
+    border-radius: 14px;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.whatsapp-icon {
+    color: #168A50;
+    background: #E4F5EB;
+    border-color: #CDEBD8;
+}
+
+
+/* Number */
+
+.contact-number {
+    color: #8192AA;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+
+/* Heading */
+
+.contact-card h3 {
+    color: #000040;
+    font-family: 'Manrope', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+
+/* Description */
+
+.contact-card p {
+    color: #68717B;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0 0 18px;
+}
+
+
+/* Links */
+
+.contact-card a {
+    position: relative;
+    z-index: 1;
+    color: #10105B;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    margin-top: 8px;
+    overflow-wrap: anywhere;
+    transition: color 0.3s ease;
+}
+
+.contact-card a:hover {
+    color: #526B91;
+}
+
+
+/* Hover */
+
+.contact-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 32px rgba(0, 0, 64, 0.09);
+}
+
+
+/* =================================
+   BUSINESS HOURS
+================================= */
+
+.contact-hours {
+    width: min(1200px, 88%);
+    margin: 75px auto;
+    padding: 55px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 60px;
+    align-items: center;
+    background: #EAF0F7;
+    border: 1px solid #D8E2EF;
+    border-radius: 20px;
+}
+
+.hours-content h2 {
+    font-family: 'Manrope', sans-serif;
+    color: #000040;
+    font-size: clamp(28px, 3vw, 38px);
+    margin: 15px 0;
+}
+
+.hours-content p {
+    color: #596579;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 350px;
+}
+
+.hours-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.hours-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #CFDCEB;
+    color: #526174;
+    font-size: 13px;
+}
+
+.hours-row:last-child {
+    border-bottom: none;
+}
+
+.hours-row strong {
+    color: #000040;
+    text-align: right;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.hours-row .closed {
+    color: #8B4545;
+}
+
+
+/* =================================
+   LOCATION / MAP
+================================= */
+
+.contact-location {
+    width: min(1200px, 88%);
+    margin: 75px auto;
+}
+
+.contact-map {
+    overflow: hidden;
+    border-radius: 18px;
+    border: 1px solid #E1E7EF;
+    box-shadow: 0 12px 35px rgba(0, 0, 64, 0.08);
+}
+
+.contact-map iframe {
+    display: block;
+    width: 100%;
+    height: 420px;
+}
+
+
+/* =================================
+   NAVBAR AND FOOTER THEME
+================================= */
+
+.site-header {
+    background: #000040;
+}
+
+.footer {
+    background: #10105B;
+    color: #FFFFFF;
+}
+
+.footer-details {
+    background: #10105B;
+    color: #FFFFFF;
+}
+
+.footer-bottom {
+    background: #000033;
+    color: #FFFFFF;
+}
+
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1000px) {
+
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-card {
+        padding: 30px 25px;
+    }
+}
+
+
+@media (max-width: 900px) {
+
+    .contact-hero {
+        padding: 45px 6% 35px;
+        min-height: 300px;
+    }
+
+    .contact-hours {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 40px;
+    }
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+
+    .contact-hero {
+        min-height: auto;
+        padding: 38px 6% 30px;
+    }
+
+    .contact-hero h1 {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    .contact-hero p {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 0;
+    }
+
+    .contact-section {
+        width: 90%;
+        margin: 20px auto 55px;
+    }
+
+    .contact-heading {
+        margin-bottom: 28px;
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .contact-card {
+        padding: 20px 15px;
+        min-height: 280px;
+        border-radius: 13px;
+    }
+
+    .contact-icon {
+        width: 43px;
+        height: 43px;
+        font-size: 21px;
+        border-radius: 11px;
+        margin-bottom: 15px;
+    }
+
+    .contact-card h3 {
+        font-size: 16px;
+    }
+
+    .contact-card p {
+        font-size: 12px;
+        line-height: 1.65;
+    }
+
+    .contact-card a {
+        font-size: 11px;
+    }
+
+    /* WhatsApp and Follow Us side by side */
+
+    .follow-card {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    .contact-hours {
+        width: 90%;
+        margin: 50px auto;
+        padding: 27px 20px;
+        gap: 25px;
+        border-radius: 15px;
+    }
+
+    .hours-row {
+        align-items: flex-start;
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .hours-row strong {
+        font-size: 12px;
+    }
+
+    .contact-location {
+        width: 90%;
+        margin: 50px auto;
+    }
+
+    .contact-map iframe {
+        height: 300px;
+    }
+}
+
+
+/* =================================
+   VERY SMALL PHONES
+================================= */
+
+@media (max-width: 360px) {
+
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .contact-card {
+        min-height: 280px;
+        padding: 16px 10px;
+    }
+
+    .contact-card h3 {
+        font-size: 15px;
+    }
+
+    .contact-card p {
+        font-size: 11px;
+    }
+
+    .contact-card a {
+        font-size: 10px;
+    }
+
+    .follow-card {
+        grid-column: auto;
+        width: 100%;
+    }
+}
